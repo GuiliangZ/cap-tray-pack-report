@@ -1,0 +1,86 @@
+#limits p+p{margin-top:6px}
+#copied.manual::before{content:"请选中下方链接复制";display:block;user-select:none;font-weight:600}
+#copied.manual{user-select:all;-webkit-user-select:all}
+#variants button{line-height:1.4}
+#prompt #variants:has(>:nth-child(8)){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:4px}
+#prompt #variants:has(>:nth-child(8)) button{padding:6px 1px;white-space:nowrap}
+.ctrlrow button:disabled{opacity:.35;cursor:default}
+#now{min-width:0}
+#table{background:#142238}
+.is-sim #table{background:#f6f8fa}
+.stage{overflow:hidden}
+#workbench .case-list button small{white-space:nowrap}
+#workbench .case-list button .ico{flex-shrink:0}
+#workbench .stage.is-sim{padding:38px 0 20px}
+#workbench .case-list.live button{max-height:none}
+#workbench .desk .case-list.live{justify-content:space-around}
+#workbench .rail .case-list{min-width:0}
+#workbench .ctrlrow .progress{min-width:35px}
+#workbench .ctrlrow .progress #scrub{min-width:0;touch-action:pan-y}
+#workbench .ctrlrow button:not(.play){width:26px;flex:none}
+#workbench .ctrlrow button .ico{width:18px}
+#workbench #rate{padding-right:23px}
+.record strong{color:#884411}
+.finish:has(+.results){margin-bottom:0}
+.results h2{display:flex;align-items:center;flex-wrap:wrap;gap:7px 15px}
+.results h2 span{font-size:13px;color:#884411;background:#fff3de;border-radius:6px;padding:4px 8px}
+.results .record{margin:10px 0 15px;font-size:14px}
+.followup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.followup article{border-top:1px solid var(--line);padding-top:14px}
+.followup h3{font-size:15px;color:var(--ink)}
+.followup p,.sim-note{font-size:14px;color:var(--quiet);line-height:1.65;margin-top:6px}
+.followup a{display:inline-block;margin-top:8px;font-size:14px}
+.sim-note{margin-top:16px;background:#f2f6fe;padding:11px 14px;border-radius:8px}
+.sim-note b{color:#1749ad}
+#workbench .ctrlrow{gap:9px}
+#workbench .stage .count{font-variant-numeric:tabular-nums}
+@media(min-width:946px) and (max-width:1024px){
+ #workbench .case-list button{gap:6px;padding-inline:5px}
+}
+@media(max-width:945px){
+ #workbench .desk .rail .case-list.live{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #workbench .desk .rail .case-list.live:has(>:nth-child(6)){grid-template-columns:repeat(6,minmax(0,1fr))}
+ .followup{grid-template-columns:1fr;gap:12px}
+ #workbench .ctrlrow{gap:5px}
+ #workbench #prompt{padding-inline:14px}
+ #workbench #variants button{padding-inline:4px}
+}
+@media(max-width:720px){
+ #workbench .desk .rail .case-list.live{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #workbench .desk .rail .case-list.live:has(>:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
+ #workbench .case-list button span{overflow-wrap:anywhere}
+ #workbench .desk .rail .case-list{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .start ol{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+ #workbench #variants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+ #workbench #variants button{font-size:12.5px;padding:5px 1px}
+ #workbench #variants:has(>:nth-child(8)){grid-template-columns:repeat(4,minmax(0,1fr))}
+ #workbench .stage.is-sim{padding:40px 0 15px}
+ #workbench .player .stage{min-height:0}
+ .caption p:first-child:after{content:" 仅供回放，不控制设备。"}
+ #workbench .ctrlrow button:not(.play){width:29px;height:39px}
+ #workbench .ctrlrow{gap:7px}
+ #workbench .controls{padding-block:10px}
+ .modes button{min-height:40px}
+}
+@media(max-width:389px){
+ #workbench .ctrlrow{gap:4px}
+ #workbench .ctrlrow button:not(.play){width:25px}
+ #workbench #rate{min-width:58px;font-size:12px}
+ #workbench .advance button{padding-inline:6px;white-space:nowrap}
+ #workbench #variants button{font-size:12px}
+ .start ol{font-size:12px}
+ header .top{gap:4px}
+ .view-nav a{padding-inline:6px}
+}
+@media(max-width:350px){
+ .examples .ico{display:none}
+ #workbench .ctrlrow .play{width:32px;height:32px}
+ #workbench .ctrlrow button:not(.play){width:23px}
+ .start ol{column-gap:3px}
+ .start li{gap:2px}
+ .start li+li:before{margin-right:1px}
+ .intro h1{font-size:21px}
+ .intro{gap:4px}
+ .brand svg{width:22px}
+ .brand strong{font-size:18px}
+}

@@ -1,2 +1,16 @@
-# cap-tray-pack-report
-28 号机 · 双臂纸盒装盘｜RUA 技能实验报告、实拍回放、仿真及操作卡
+# 28 号机 · 双臂纸盒装盘
+
+[打开交互报告](https://guiliangz.github.io/cap-tray-pack-report/#demo-tray) · [现场复核](https://guiliangz.github.io/cap-tray-pack-report/#field-latest) · [操作卡](https://guiliangz.github.io/cap-tray-pack-report/simple.html)
+
+两只机械臂清点工作区内平放的纸盒，分别抓取、翻正、送入托盘。松手前检查盒底支撑，撤手后复查纸盒是否直立、朝向一致、相邻贴齐。
+
+**本次真机整盘尚未通过验收。** 12 月 29 日从空盘开始的试验中，双手成功抓起第一对纸盒。底盘里程变化超过限值，保护生效时两盒都未放开，归位 0/14。相同初始布局的三次基准仿真均完成 14/14。先前跨轮续装和短厚盒补排分别统计。
+
+## 报告内容
+
+- [6 段实拍回放](https://guiliangz.github.io/cap-tray-pack-report/#videos)按事件顺序展示关键照片，每帧附有来源时间。回放速度与机械臂实际运行时间不同。
+- [仿真和现场记录](https://guiliangz.github.io/cap-tray-pack-report/#evidence)分别列出初始状态、动作范围、复核证据和限制。
+- [6 页实验报告 PDF](https://guiliangz.github.io/cap-tray-pack-report/report.pdf)和[一页操作卡 PDF](https://guiliangz.github.io/cap-tray-pack-report/simple.pdf)可直接打印。
+- [汇总数据 ZIP](https://guiliangz.github.io/cap-tray-pack-report/data/tray-sp28-data.zip)包含逐轮记录、时间线、仿真、间隙估计和复核结果。CSV 文件使用 UTF-8 编码。
+
+本报告收录至 2026 年 12 月 29 日 19:15 的现场资料，时间以机端记录为准。页面仅供查阅，不连接机器人。报告中的历史图像和离线结果不能用于确认设备当前状态。本仓库不包含机器人控制程序、设备标定、原始传感器日志或连接配置。
